@@ -4,7 +4,7 @@ Command-line tool for the LexSelect External API. Single binary, no runtime depe
 
 ## Install
 
-Requires Go 1.26.10 or newer. An older Go downloads that toolchain
+Requires Go 1.27.4 or newer. An older Go downloads that toolchain
 automatically (unless `GOTOOLCHAIN=local` is set).
 
 ```bash
